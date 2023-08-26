@@ -42,11 +42,17 @@ Nossa documentação inclui os seguintes diagramas:
 
 Conheça os membros da equipe que contribuíram para o desenvolvimento do projeto NPVet:
 
-- **Scrum Master / Desenvolvedor:** [Jean Moschen](https://github.com/jean-mb) 👨‍💻
-- **Product Owner / Desenvolvedor:** [Gustavo Piegat](https://github.com/Piegat) 👨‍💼
-- **Desenvolvedor:** [Vinicius Aquino](https://github.com/vainicius) 👨‍💻
-- **Desenvolvedora:** [Bouchra Akl](https://github.com/bouchraakl) 👩‍💻
+- **Scrum Master / Desenvolvedor:**  [Jean Moschen](https://github.com/jean-mb)
+- **Product Owner / Desenvolvedor:** [Gustavo Piegat](https://github.com/Piegat)
+- **Desenvolvedor:** [Vinicius Aquino](https://github.com/vainicius)
+- **Desenvolvedora:** [Bouchra Akl](https://github.com/bouchraakl)
 
-Agradecemos à nossa equipe pelo empenho e dedicação na construção deste projeto.
+> | ![Jean Moschen](https://github.com/jean-mb.png?size=64) | ![Gustavo Piegat](https://github.com/Piegat.png?size=64) | ![Vinicius Aquino](https://github.com/vainicius.png?size=64) | ![Bouchra Akl](https://github.com/bouchraakl.png?size=64) |
+> | --- | --- | --- | --- |
+> | [Jean Moschen](https://github.com/jean-mb) | [Gustavo Piegat](https://github.com/Piegat) | [Vinicius Aquino](https://github.com/vainicius) | [Bouchra Akl](https://github.com/bouchraakl) |
 
-![orbitech](https://github.com/orbitechz/NPVet-Backend/assets/79486623/2113ac14-f089-4809-9238-4734bb783b9c)
+---
+_**Equipe Orbitech.**_ ❤️ 
+
+![orbitech_menor](https://github.com/orbitechz/NPVet-Backend/assets/79486623/0c79ec2a-02ce-4796-ae98-63b06807b739)
+
