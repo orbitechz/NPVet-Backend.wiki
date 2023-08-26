@@ -20,8 +20,8 @@ O NPVet é uma aplicação desenvolvida para atender às necessidades de hospita
 
 Nossa documentação inclui os seguintes diagramas:
 
-- [Diagrama de Casos de Uso](/wiki/Diagramas#casos-de-uso): Uma representação visual dos casos de uso do sistema NPVet.
-- [Diagrama Entidade-Relacionamento (DER)](/wiki/Diagramas#diagrama-entidade-relacionamento-der): Uma representação visual da estrutura do banco de dados e das entidades envolvidas.
+- [Diagrama de Casos de Uso](https://github.com/orbitechz/NPVet-Backend/wiki/Diagramas#casos-de-uso): Uma representação visual dos casos de uso do sistema NPVet.
+- [Diagrama Entidade-Relacionamento (DER)](https://github.com/orbitechz/NPVet-Backend/wiki/Diagramas#diagrama-entidade-relacionamento-der): Uma representação visual da estrutura do banco de dados e das entidades envolvidas.
 
 ## Conteúdo da Wiki 📚
 
