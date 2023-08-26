@@ -10,14 +10,18 @@ O NPVet é uma aplicação desenvolvida para atender às necessidades de hospita
 
 ## Tecnologias Utilizadas 🛠️
 
-O projeto NPVet utiliza as seguintes tecnologias:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white)
+![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-- **Java**: A linguagem de programação principal do projeto.
-- **Spring Boot**: Um framework de desenvolvimento Java para criação de APIs RESTful.
-- **Hibernate**: Uma biblioteca de mapeamento objeto-relacional para Java.
-- **PostgreSQL**: Um sistema de gerenciamento de banco de dados relacional.
-- **Docker**: Uma plataforma de contêiner que facilita a implantação e execução de aplicativos em contêineres.
-- **Postman**: Uma ferramenta de colaboração para testar APIs.
+## Diagramas do Projeto 📊
+
+Nossa documentação inclui os seguintes diagramas:
+
+- [Diagrama de Casos de Uso](/wiki/Diagrama-de-Casos-de-Uso.md): Uma representação visual dos casos de uso do sistema NPVet.
+- [Diagrama Entidade-Relacionamento (DER)](/wiki/Diagrama-Entidade-Relacionamento.md): Uma representação visual da estrutura do banco de dados e das entidades envolvidas.
 
 ## Conteúdo da Wiki 📚
 
