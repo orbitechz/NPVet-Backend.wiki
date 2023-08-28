@@ -26,7 +26,7 @@ Nossa documentação inclui os seguintes diagramas:
 ## Conteúdo da Wiki 📚
 
 1. **Documentação da API**
-   - [Rotas da API](orbitechz/NPVet-Backend/wiki/Rotas-de-API): Uma lista completa das rotas disponíveis na API, incluindo exemplos de solicitações e respostas.
+   - [Rotas da API](/orbitechz/NPVet-Backend/wiki/Rotas-de-API): Uma lista completa das rotas disponíveis na API, incluindo exemplos de solicitações e respostas.
    - [Códigos de Erro](/wiki/Codigos-de-Erro.md): Uma descrição dos códigos de erro que podem ser retornados pela API e o que eles significam.
    
 2. **Estrutura do Banco de Dados**
