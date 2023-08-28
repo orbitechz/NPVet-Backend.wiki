@@ -4,7 +4,7 @@ Para melhor organização e apresentação do projeto, deve-se seguir a seguinte
 
 ### Padrões Gerais 
 - As rotas devem ser no singular e sem prefixo. ex.: `/{entidade}`
-- Será usado SOMENTE `@PathVariable` para parametrizações na URL, ex.: `/tutor/1`
+- Será usado SOMENTE `@PathVariable` para parametrizações na URL, ex.: `/tutor/{id}`
 - Os nomes dos métodos deveram ser iguais na **Controller** e sua respectiva **Service**. 
 
 ### Endpoints GET
