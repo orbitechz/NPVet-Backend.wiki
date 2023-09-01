@@ -10,7 +10,7 @@ Para melhor organização e apresentação do projeto, deve-se seguir a seguinte
 ### Endpoints GET
 - Procurar por ID
   - Método: `getById`
-  - Rota: `/{id}`
+  - Rota: `/id/{id}`
 - Procurar todos
   - Método: `getAll`
   - Rota: `/all` 
