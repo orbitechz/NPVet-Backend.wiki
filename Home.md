@@ -47,7 +47,7 @@ Conheça os membros da equipe que contribuíram para o desenvolvimento do projet
 - **Desenvolvedor:** [Vinicius Aquino](https://github.com/viniaqf)
 - **Desenvolvedora:** [Bouchra Akl](https://github.com/bouchraakl)
 
-> | ![Jean Moschen](https://github.com/jean-mb.png?size=64) | ![Gustavo Piegat](https://github.com/Piegat.png?size=64) | ![Vinicius Aquino](https://github.com/vainicius.png?size=64) | ![Bouchra Akl](https://github.com/bouchraakl.png?size=64) |
+> | ![Jean Moschen](https://github.com/jean-mb.png?size=64) | ![Gustavo Piegat](https://github.com/Piegat.png?size=64) | ![Vinicius Aquino](https://github.com/viniaqf.png?size=64) | ![Bouchra Akl](https://github.com/bouchraakl.png?size=64) |
 > | --- | --- | --- | --- |
 > | [Jean Moschen](https://github.com/jean-mb) | [Gustavo Piegat](https://github.com/Piegat) | [Vinicius Aquino](https://github.com/viniaqf) | [Bouchra Akl](https://github.com/bouchraakl) |
 
