@@ -44,12 +44,12 @@ Conheça os membros da equipe que contribuíram para o desenvolvimento do projet
 
 - **Scrum Master / Desenvolvedor:**  [Jean Moschen](https://github.com/jean-mb)
 - **Product Owner / Desenvolvedor:** [Gustavo Piegat](https://github.com/Piegat)
-- **Desenvolvedor:** [Vinicius Aquino](https://github.com/vainicius)
+- **Desenvolvedor:** [Vinicius Aquino](https://github.com/viniaqf)
 - **Desenvolvedora:** [Bouchra Akl](https://github.com/bouchraakl)
 
 > | ![Jean Moschen](https://github.com/jean-mb.png?size=64) | ![Gustavo Piegat](https://github.com/Piegat.png?size=64) | ![Vinicius Aquino](https://github.com/vainicius.png?size=64) | ![Bouchra Akl](https://github.com/bouchraakl.png?size=64) |
 > | --- | --- | --- | --- |
-> | [Jean Moschen](https://github.com/jean-mb) | [Gustavo Piegat](https://github.com/Piegat) | [Vinicius Aquino](https://github.com/vainicius) | [Bouchra Akl](https://github.com/bouchraakl) |
+> | [Jean Moschen](https://github.com/jean-mb) | [Gustavo Piegat](https://github.com/Piegat) | [Vinicius Aquino](https://github.com/viniaqf) | [Bouchra Akl](https://github.com/bouchraakl) |
 
 ---
 _**Equipe Orbitech.**_ ❤️ 
